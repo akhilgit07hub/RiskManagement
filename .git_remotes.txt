@@ -1,0 +1,2 @@
+origin	https://github.com/akhilgit07hub/SAP-BTP-risk-management-project.git (fetch)
+origin	https://github.com/akhilgit07hub/SAP-BTP-risk-management-project.git (push)
