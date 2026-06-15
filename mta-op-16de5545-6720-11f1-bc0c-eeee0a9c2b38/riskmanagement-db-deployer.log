@@ -1,0 +1,810 @@
+#2026 06 13 12:06:07.632#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:05:17.126186] Updated app with guid a03e04ba-b5b2-4ce4-85c7-2db076d5e204 ({"lifecycle"=>{"data"=>{"buildpacks"=>["nodejs_buildpack"]}, "type"=>"buildpack"}}) (STDOUT, API)#
+#2026 06 13 12:06:07.632#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:05:17.255230] Updating process: "web" (STDOUT, API)#
+#2026 06 13 12:06:07.632#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:05:47.574259] Uploading app package for app with guid a03e04ba-b5b2-4ce4-85c7-2db076d5e204 (STDOUT, API)#
+#2026 06 13 12:06:07.632#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:05:47.764400] Updated app with guid a03e04ba-b5b2-4ce4-85c7-2db076d5e204 ({"environment_variables"=>"[PRIVATE DATA HIDDEN]"}) (STDOUT, API)#
+#2026 06 13 12:06:07.632#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:05:58.019654] Creating build for app with guid a03e04ba-b5b2-4ce4-85c7-2db076d5e204 (STDOUT, API)#
+#2026 06 13 12:06:07.632#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:05:58.498090] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2026 06 13 12:06:07.632#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:05:58.543063] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2026 06 13 12:06:07.632#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:05:58.543163] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 creating container for instance 8e789fda-0710-44c8-8308-ac69ec0171fb (STDOUT, STG)#
+#2026 06 13 12:06:07.632#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:05:59.280765] Security group rules were updated (STDOUT, STG)#
+#2026 06 13 12:06:07.632#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:05:59.376374] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully created container for instance 8e789fda-0710-44c8-8308-ac69ec0171fb (STDOUT, STG)#
+#2026 06 13 12:06:07.632#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:05:59.968496] Downloading build artifacts cache... (STDOUT, STG)#
+#2026 06 13 12:06:07.632#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:05:59.968542] Downloading app package... (STDOUT, STG)#
+#2026 06 13 12:06:07.632#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:00.036549] Downloaded app package (4.2K) (STDOUT, STG)#
+#2026 06 13 12:06:07.632#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:00.334524] Downloaded build artifacts cache (2.8M) (STDOUT, STG)#
+#2026 06 13 12:06:07.632#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:00.459119] -----> Nodejs Buildpack version 1.9.1 (STDOUT, STG)#
+#2026 06 13 12:06:07.632#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:00.460278] -----> Bootstrapping python (STDOUT, STG)#
+#2026 06 13 12:06:07.632#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:00.460300] -----> Installing python 3.13.13 (STDOUT, STG)#
+#2026 06 13 12:06:07.632#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:00.460470] Copy [/tmp/buildpacks/ac648aa71a7866ca/dependencies/268a5e3743d51a14b86ea9da64439307/python_3.13.13_linux_x64_cflinuxfs4_8311abbf.tgz] (STDOUT, STG)#
+#2026 06 13 12:06:07.632#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:04.609171] -----> Installing binaries (STDOUT, STG)#
+#2026 06 13 12:06:07.632#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:04.609381] engines.node (package.json): >=18 (STDOUT, STG)#
+#2026 06 13 12:06:07.632#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:04.609397] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2026 06 13 12:06:07.632#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:04.609403] [31;1m**WARNING**[0m Dangerous semver range (>) in engines.node. See: http://docs.cloudfoundry.org/buildpacks/node/node-tips.html (STDOUT, STG)#
+#2026 06 13 12:06:07.632#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:04.609450] -----> Installing node 24.15.0 (STDOUT, STG)#
+#2026 06 13 12:06:07.632#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:04.609673] Copy [/tmp/buildpacks/ac648aa71a7866ca/dependencies/6441e97e6386f47ec4c16cfdf8db0a17/node_24.15.0_linux_x64_cflinuxfs4_1a62d98b.tgz] (STDOUT, STG)#
+#2026 06 13 12:06:07.632#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:07.217660] Using default npm version: 11.12.1 (STDOUT, STG)#
+#2026 06 13 12:06:07.632#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:07.217686] -----> Installing yarn 1.22.22 (STDOUT, STG)#
+#2026 06 13 12:06:07.632#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:07.217929] Copy [/tmp/buildpacks/ac648aa71a7866ca/dependencies/e4fe26756e9984a665478d350474fa2e/yarn_1.22.22_linux_noarch_any-stack_b6132b86.tgz] (STDOUT, STG)#
+#2026 06 13 12:06:17.648#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:07.625398] Installed yarn 1.22.22 (STDOUT, STG)#
+#2026 06 13 12:06:17.648#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:07.625434] -----> Creating runtime environment (STDOUT, STG)#
+#2026 06 13 12:06:17.648#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:07.627865] [34;1mPRO TIP:[0m It is recommended to vendor the application's Node.js dependencies (STDOUT, STG)#
+#2026 06 13 12:06:17.648#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:07.627877] Visit http://docs.cloudfoundry.org/buildpacks/node/index.html#vendoring (STDOUT, STG)#
+#2026 06 13 12:06:17.648#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:07.627888] NODE_ENV=production (STDOUT, STG)#
+#2026 06 13 12:06:17.648#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:07.627891] NODE_HOME=/tmp/contents4060700758/deps/0/node (STDOUT, STG)#
+#2026 06 13 12:06:17.648#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:07.627992] NODE_MODULES_CACHE=true (STDOUT, STG)#
+#2026 06 13 12:06:17.648#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:07.628010] NODE_VERBOSE=false (STDOUT, STG)#
+#2026 06 13 12:06:17.648#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:07.628059] NPM_CONFIG_LOGLEVEL=error (STDOUT, STG)#
+#2026 06 13 12:06:17.648#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:07.628062] NPM_CONFIG_PRODUCTION=true (STDOUT, STG)#
+#2026 06 13 12:06:17.648#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:07.628101] -----> Building dependencies (STDOUT, STG)#
+#2026 06 13 12:06:17.648#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:07.628155] Installing node modules (package.json) (STDOUT, STG)#
+#2026 06 13 12:06:17.648#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:09.441258] added 29 packages, and audited 30 packages in 2s (STDOUT, STG)#
+#2026 06 13 12:06:17.648#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:09.441297] 4 packages are looking for funding (STDOUT, STG)#
+#2026 06 13 12:06:17.648#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:09.441309] run `npm fund` for details (STDOUT, STG)#
+#2026 06 13 12:06:17.648#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:09.442747] found 0 vulnerabilities (STDOUT, STG)#
+#2026 06 13 12:06:17.648#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:10.075485] [31;1m**WARNING**[0m Unmet dependencies don't fail npm install but may cause runtime issues (STDOUT, STG)#
+#2026 06 13 12:06:17.648#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:10.075509] See: https://github.com/npm/npm/issues/7494 (STDOUT, STG)#
+#2026 06 13 12:06:17.648#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33546#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:10.100320] Contrast Security no credentials found. Will not write environment files. (STDOUT, STG)#
+#2026 06 13 12:06:27.712#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13858#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:19.486215] Exit status 0 (STDOUT, STG)#
+#2026 06 13 12:06:27.712#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13858#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:19.486261] Uploading droplet, build artifacts cache... (STDOUT, STG)#
+#2026 06 13 12:06:27.712#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13858#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:19.486298] Uploading droplet... (STDOUT, STG)#
+#2026 06 13 12:06:27.712#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13858#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:19.486348] Uploading build artifacts cache... (STDOUT, STG)#
+#2026 06 13 12:06:27.712#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13858#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:19.556883] Uploaded build artifacts cache (2.8M) (STDOUT, STG)#
+#2026 06 13 12:06:27.712#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13858#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:20.251001] Creating droplet for app with guid a03e04ba-b5b2-4ce4-85c7-2db076d5e204 (STDOUT, API)#
+#2026 06 13 12:06:27.712#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13858#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:24.317458] Uploaded droplet (58.5M) (STDOUT, STG)#
+#2026 06 13 12:06:27.712#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13858#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:24.338212] Uploading complete (STDOUT, STG)#
+#2026 06 13 12:06:27.712#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13858#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:25.103530] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance 8e789fda-0710-44c8-8308-ac69ec0171fb (STDOUT, STG)#
+#2026 06 13 12:06:27.712#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13858#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:25.103585] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance 8e789fda-0710-44c8-8308-ac69ec0171fb (STDOUT, STG)#
+#2026 06 13 12:06:27.712#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13858#
+[PollStageAppStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:25.152203] Staging complete for build 8e789fda-0710-44c8-8308-ac69ec0171fb (STDOUT, API)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:05:17.126186] Updated app with guid a03e04ba-b5b2-4ce4-85c7-2db076d5e204 ({"lifecycle"=>{"data"=>{"buildpacks"=>["nodejs_buildpack"]}, "type"=>"buildpack"}}) (STDOUT, API)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:05:17.255230] Updating process: "web" (STDOUT, API)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:05:47.574259] Uploading app package for app with guid a03e04ba-b5b2-4ce4-85c7-2db076d5e204 (STDOUT, API)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:05:47.764400] Updated app with guid a03e04ba-b5b2-4ce4-85c7-2db076d5e204 ({"environment_variables"=>"[PRIVATE DATA HIDDEN]"}) (STDOUT, API)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:05:58.019654] Creating build for app with guid a03e04ba-b5b2-4ce4-85c7-2db076d5e204 (STDOUT, API)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:05:58.498090] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:05:58.543063] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:05:58.543163] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 creating container for instance 8e789fda-0710-44c8-8308-ac69ec0171fb (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:05:59.280765] Security group rules were updated (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:05:59.376374] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully created container for instance 8e789fda-0710-44c8-8308-ac69ec0171fb (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:05:59.968496] Downloading build artifacts cache... (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:05:59.968542] Downloading app package... (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:00.036549] Downloaded app package (4.2K) (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:00.334524] Downloaded build artifacts cache (2.8M) (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:00.459119] -----> Nodejs Buildpack version 1.9.1 (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:00.460278] -----> Bootstrapping python (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:00.460300] -----> Installing python 3.13.13 (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:00.460470] Copy [/tmp/buildpacks/ac648aa71a7866ca/dependencies/268a5e3743d51a14b86ea9da64439307/python_3.13.13_linux_x64_cflinuxfs4_8311abbf.tgz] (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:04.609171] -----> Installing binaries (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:04.609381] engines.node (package.json): >=18 (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:04.609397] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:04.609403] [31;1m**WARNING**[0m Dangerous semver range (>) in engines.node. See: http://docs.cloudfoundry.org/buildpacks/node/node-tips.html (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:04.609450] -----> Installing node 24.15.0 (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:04.609673] Copy [/tmp/buildpacks/ac648aa71a7866ca/dependencies/6441e97e6386f47ec4c16cfdf8db0a17/node_24.15.0_linux_x64_cflinuxfs4_1a62d98b.tgz] (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:07.217660] Using default npm version: 11.12.1 (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:07.217686] -----> Installing yarn 1.22.22 (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:07.217929] Copy [/tmp/buildpacks/ac648aa71a7866ca/dependencies/e4fe26756e9984a665478d350474fa2e/yarn_1.22.22_linux_noarch_any-stack_b6132b86.tgz] (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:07.625398] Installed yarn 1.22.22 (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:07.625434] -----> Creating runtime environment (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:07.627865] [34;1mPRO TIP:[0m It is recommended to vendor the application's Node.js dependencies (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:07.627877] Visit http://docs.cloudfoundry.org/buildpacks/node/index.html#vendoring (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:07.627888] NODE_ENV=production (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:07.627891] NODE_HOME=/tmp/contents4060700758/deps/0/node (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:07.627992] NODE_MODULES_CACHE=true (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:07.628010] NODE_VERBOSE=false (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:07.628059] NPM_CONFIG_LOGLEVEL=error (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:07.628062] NPM_CONFIG_PRODUCTION=true (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:07.628101] -----> Building dependencies (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:07.628155] Installing node modules (package.json) (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:09.441258] added 29 packages, and audited 30 packages in 2s (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:09.441297] 4 packages are looking for funding (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:09.441309] run `npm fund` for details (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:09.442747] found 0 vulnerabilities (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:10.075485] [31;1m**WARNING**[0m Unmet dependencies don't fail npm install but may cause runtime issues (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:10.075509] See: https://github.com/npm/npm/issues/7494 (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:10.100320] Contrast Security no credentials found. Will not write environment files. (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:19.486215] Exit status 0 (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:19.486261] Uploading droplet, build artifacts cache... (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:19.486298] Uploading droplet... (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:19.486348] Uploading build artifacts cache... (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:19.556883] Uploaded build artifacts cache (2.8M) (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:20.251001] Creating droplet for app with guid a03e04ba-b5b2-4ce4-85c7-2db076d5e204 (STDOUT, API)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:24.317458] Uploaded droplet (58.5M) (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:24.338212] Uploading complete (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:25.103530] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance 8e789fda-0710-44c8-8308-ac69ec0171fb (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:25.103585] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance 8e789fda-0710-44c8-8308-ac69ec0171fb (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:25.152203] Staging complete for build 8e789fda-0710-44c8-8308-ac69ec0171fb (STDOUT, API)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:27.738974] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance 8e789fda-0710-44c8-8308-ac69ec0171fb (STDOUT, STG)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:27.785340] Updated app with guid a03e04ba-b5b2-4ce4-85c7-2db076d5e204 ({:droplet_guid=>"4221826a-a037-451d-920c-89e8475a7798"}) (STDOUT, API)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:28.381682] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 creating container for instance abbdde8d-8a9f-46fb-b238-1c501a817285 (STDOUT, CELL)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:29.144748] Security group rules were updated (STDOUT, CELL)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:29.239323] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully created container for instance abbdde8d-8a9f-46fb-b238-1c501a817285 (STDOUT, CELL)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:34.334279] Invoking pre-start scripts. (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:34.530851] Invoking start command. (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:34.957053] > start (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:34.957080] > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:35.086660] VCAP_SERVICES: (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:35.086837] { (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:35.086850] "hana": [ (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:35.086855] { (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:35.086858] "name": "riskmanagement-db", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:35.086861] "label": "hana", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:35.086891] "plan": "hdi-shared", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:35.086894] "credentials": { (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:35.086897] "schema": "D82EE8E43ACE436781DF981E81185A39", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:35.086900] "database_id": "90b6793e-53d8-43b4-8214-38ffead076bd", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:35.086903] "user": "D82EE8E43ACE436781DF981E81185A39_EBOZUV1VJW1X6ZNUIOU1NJVOO_RT", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:35.086908] "hdi_user": "D82EE8E43ACE436781DF981E81185A39_EBOZUV1VJW1X6ZNUIOU1NJVOO_DT" (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:35.086915] }, (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:35.086917] "tags": [ (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:35.086923] "hana", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:35.086925] "database", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:35.086927] "relational" (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:35.086929] ] (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:35.086932] } (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:35.086933] ] (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:37.742#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33564#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:35.086935] } (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:47.730#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33571#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:39.305485] @sap/hdi-deploy, version 5.6.1 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.15.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:47.730#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33571#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:39.305989] Deployment started at 2026-06-13 12:06:39 (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:47.730#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33571#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:39.306207] Using hdb@2.27.1 for connection (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:47.730#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33571#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:39.306216] Detection of server version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:47.730#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33571#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:39.306262] Detection of cloud version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:47.730#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33571#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:39.306433] Detection of container API version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:47.730#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33571#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:39.306475] Detection of HDI version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:47.730#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33571#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:39.306943] Deployment ended at 2026-06-13 12:06:39 (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:47.730#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33571#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:39.307299] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:06:47.730#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33571#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:39.307770] (4s 310ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:47.730#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33571#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:39.321186] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:06:47.730#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33571#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:39.321206] npm notice New minor version of npm available! 11.12.1 -> 11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:06:47.730#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33571#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:39.321209] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:06:47.730#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33571#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:39.321215] npm notice To update run: npm install -g npm@11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:06:47.730#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33571#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:39.321217] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:06:47.730#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33571#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:39.388243] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:47.730#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33571#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:40.324784] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance abbdde8d-8a9f-46fb-b238-1c501a817285 (STDOUT, CELL)#
+#2026 06 13 12:06:47.730#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33571#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:40.324834] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance abbdde8d-8a9f-46fb-b238-1c501a817285 (STDOUT, CELL)#
+#2026 06 13 12:06:47.730#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33571#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:43.225964] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance abbdde8d-8a9f-46fb-b238-1c501a817285 (STDOUT, CELL)#
+#2026 06 13 12:06:57.753#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33576#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:39.305485] @sap/hdi-deploy, version 5.6.1 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.15.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:57.753#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33576#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:39.305989] Deployment started at 2026-06-13 12:06:39 (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:57.753#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33576#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:39.306207] Using hdb@2.27.1 for connection (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:57.753#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33576#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:39.306216] Detection of server version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:57.753#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33576#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:39.306262] Detection of cloud version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:57.753#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33576#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:39.306433] Detection of container API version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:57.753#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33576#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:39.306475] Detection of HDI version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:57.753#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33576#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:39.306943] Deployment ended at 2026-06-13 12:06:39 (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:57.753#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33576#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:39.307299] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:06:57.753#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33576#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:39.307770] (4s 310ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:57.753#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33576#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:39.321186] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:06:57.753#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33576#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:39.321206] npm notice New minor version of npm available! 11.12.1 -> 11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:06:57.753#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33576#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:39.321209] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:06:57.753#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33576#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:39.321215] npm notice To update run: npm install -g npm@11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:06:57.753#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33576#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:39.321217] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:06:57.753#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33576#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:39.388243] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:57.753#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33576#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:40.324784] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance abbdde8d-8a9f-46fb-b238-1c501a817285 (STDOUT, CELL)#
+#2026 06 13 12:06:57.753#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33576#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:40.324834] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance abbdde8d-8a9f-46fb-b238-1c501a817285 (STDOUT, CELL)#
+#2026 06 13 12:06:57.753#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33576#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:43.225964] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance abbdde8d-8a9f-46fb-b238-1c501a817285 (STDOUT, CELL)#
+#2026 06 13 12:06:57.753#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33576#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:50.195466] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 creating container for instance 593bd923-99d3-4c72-866a-dca58f535132 (STDOUT, CELL)#
+#2026 06 13 12:06:57.753#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33576#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:51.045235] Security group rules were updated (STDOUT, CELL)#
+#2026 06 13 12:06:57.753#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33576#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:51.166746] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 successfully created container for instance 593bd923-99d3-4c72-866a-dca58f535132 (STDOUT, CELL)#
+#2026 06 13 12:06:57.753#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33576#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:56.391026] Invoking pre-start scripts. (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:57.753#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33576#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:56.594907] Invoking start command. (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:57.753#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33576#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.081647] > start (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:06:57.753#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33576#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.081677] > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.229850] VCAP_SERVICES: (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230082] { (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230099] "hana": [ (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230102] { (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230106] "name": "riskmanagement-db", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230109] "label": "hana", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230113] "plan": "hdi-shared", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230115] "credentials": { (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230122] "schema": "D82EE8E43ACE436781DF981E81185A39", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230125] "database_id": "90b6793e-53d8-43b4-8214-38ffead076bd", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230132] "user": "D82EE8E43ACE436781DF981E81185A39_EBOZUV1VJW1X6ZNUIOU1NJVOO_RT", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230135] "hdi_user": "D82EE8E43ACE436781DF981E81185A39_EBOZUV1VJW1X6ZNUIOU1NJVOO_DT" (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230137] }, (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230146] "tags": [ (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230148] "hana", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230151] "database", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230153] "relational" (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230158] ] (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230161] } (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230163] ] (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230165] } (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:01.447106] @sap/hdi-deploy, version 5.6.1 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.15.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:01.447275] Deployment started at 2026-06-13 12:07:01 (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:01.447479] Using hdb@2.27.1 for connection (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:01.447487] Detection of server version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:01.447515] Detection of cloud version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:01.447518] Detection of container API version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:01.447521] Detection of HDI version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:01.447909] Deployment ended at 2026-06-13 12:07:01 (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:01.449169] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:01.449666] (4s 324ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:01.464365] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:01.464386] npm notice New minor version of npm available! 11.12.1 -> 11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:01.464389] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:01.464393] npm notice To update run: npm install -g npm@11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:01.464395] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:01.532626] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:02.062236] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 stopping instance 593bd923-99d3-4c72-866a-dca58f535132 (STDOUT, CELL)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:02.062280] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 destroying container for instance 593bd923-99d3-4c72-866a-dca58f535132 (STDOUT, CELL)#
+#2026 06 13 12:07:07.794#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33584#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:06.164702] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 successfully destroyed container for instance 593bd923-99d3-4c72-866a-dca58f535132 (STDOUT, CELL)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.229850] VCAP_SERVICES: (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230082] { (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230099] "hana": [ (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230102] { (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230106] "name": "riskmanagement-db", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230109] "label": "hana", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230113] "plan": "hdi-shared", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230115] "credentials": { (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230122] "schema": "D82EE8E43ACE436781DF981E81185A39", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230125] "database_id": "90b6793e-53d8-43b4-8214-38ffead076bd", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230132] "user": "D82EE8E43ACE436781DF981E81185A39_EBOZUV1VJW1X6ZNUIOU1NJVOO_RT", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230135] "hdi_user": "D82EE8E43ACE436781DF981E81185A39_EBOZUV1VJW1X6ZNUIOU1NJVOO_DT" (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230137] }, (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230146] "tags": [ (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230148] "hana", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230151] "database", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230153] "relational" (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230158] ] (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230161] } (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230163] ] (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:06:57.230165] } (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:01.447106] @sap/hdi-deploy, version 5.6.1 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.15.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:01.447275] Deployment started at 2026-06-13 12:07:01 (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:01.447479] Using hdb@2.27.1 for connection (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:01.447487] Detection of server version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:01.447515] Detection of cloud version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:01.447518] Detection of container API version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:01.447521] Detection of HDI version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:01.447909] Deployment ended at 2026-06-13 12:07:01 (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:01.449169] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:01.449666] (4s 324ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:01.464365] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:01.464386] npm notice New minor version of npm available! 11.12.1 -> 11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:01.464389] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:01.464393] npm notice To update run: npm install -g npm@11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:01.464395] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:01.532626] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:02.062236] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 stopping instance 593bd923-99d3-4c72-866a-dca58f535132 (STDOUT, CELL)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:02.062280] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 destroying container for instance 593bd923-99d3-4c72-866a-dca58f535132 (STDOUT, CELL)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:06.164702] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 successfully destroyed container for instance 593bd923-99d3-4c72-866a-dca58f535132 (STDOUT, CELL)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:11.393985] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 creating container for instance d9578f6f-a9d8-472b-a818-1c557db622f5 (STDOUT, CELL)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:12.148685] Security group rules were updated (STDOUT, CELL)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:12.272151] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully created container for instance d9578f6f-a9d8-472b-a818-1c557db622f5 (STDOUT, CELL)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.188575] Invoking pre-start scripts. (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:17.907#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33590#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.387156] Invoking start command. (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.795712] > start (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.795747] > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933396] VCAP_SERVICES: (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933610] { (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933624] "hana": [ (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933627] { (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933631] "name": "riskmanagement-db", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933634] "label": "hana", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933636] "plan": "hdi-shared", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933639] "credentials": { (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933646] "schema": "D82EE8E43ACE436781DF981E81185A39", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933648] "database_id": "90b6793e-53d8-43b4-8214-38ffead076bd", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933651] "user": "D82EE8E43ACE436781DF981E81185A39_EBOZUV1VJW1X6ZNUIOU1NJVOO_RT", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933654] "hdi_user": "D82EE8E43ACE436781DF981E81185A39_EBOZUV1VJW1X6ZNUIOU1NJVOO_DT" (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933656] }, (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933659] "tags": [ (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933677] "hana", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933679] "database", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933681] "relational" (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933687] ] (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933692] } (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933694] ] (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933697] } (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.130333] @sap/hdi-deploy, version 5.6.1 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.15.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.130534] Deployment started at 2026-06-13 12:07:22 (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.130826] Using hdb@2.27.1 for connection (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.130838] Detection of server version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.130897] Detection of cloud version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.130908] Detection of container API version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.130916] Detection of HDI version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.131267] Deployment ended at 2026-06-13 12:07:22 (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.131434] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.131789] (4s 291ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.145226] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.145251] npm notice New minor version of npm available! 11.12.1 -> 11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.145254] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.145262] npm notice To update run: npm install -g npm@11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.145265] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.213232] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.774235] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance d9578f6f-a9d8-472b-a818-1c557db622f5 (STDOUT, CELL)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.774284] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance d9578f6f-a9d8-472b-a818-1c557db622f5 (STDOUT, CELL)#
+#2026 06 13 12:07:27.799#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33597#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:25.227286] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance d9578f6f-a9d8-472b-a818-1c557db622f5 (STDOUT, CELL)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.795712] > start (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.795747] > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933396] VCAP_SERVICES: (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933610] { (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933624] "hana": [ (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933627] { (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933631] "name": "riskmanagement-db", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933634] "label": "hana", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933636] "plan": "hdi-shared", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933639] "credentials": { (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933646] "schema": "D82EE8E43ACE436781DF981E81185A39", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933648] "database_id": "90b6793e-53d8-43b4-8214-38ffead076bd", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933651] "user": "D82EE8E43ACE436781DF981E81185A39_EBOZUV1VJW1X6ZNUIOU1NJVOO_RT", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933654] "hdi_user": "D82EE8E43ACE436781DF981E81185A39_EBOZUV1VJW1X6ZNUIOU1NJVOO_DT" (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933656] }, (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933659] "tags": [ (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933677] "hana", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933679] "database", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933681] "relational" (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933687] ] (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933692] } (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933694] ] (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:17.933697] } (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.130333] @sap/hdi-deploy, version 5.6.1 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.15.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.130534] Deployment started at 2026-06-13 12:07:22 (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.130826] Using hdb@2.27.1 for connection (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.130838] Detection of server version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.130897] Detection of cloud version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.130908] Detection of container API version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.130916] Detection of HDI version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.131267] Deployment ended at 2026-06-13 12:07:22 (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.131434] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.131789] (4s 291ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.145226] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.145251] npm notice New minor version of npm available! 11.12.1 -> 11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.145254] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.145262] npm notice To update run: npm install -g npm@11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.145265] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.213232] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.774235] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance d9578f6f-a9d8-472b-a818-1c557db622f5 (STDOUT, CELL)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:22.774284] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance d9578f6f-a9d8-472b-a818-1c557db622f5 (STDOUT, CELL)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:25.227286] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance d9578f6f-a9d8-472b-a818-1c557db622f5 (STDOUT, CELL)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:29.672316] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 creating container for instance 2594f12e-5ef3-4fd7-83fe-648b37403883 (STDOUT, CELL)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:30.476806] Security group rules were updated (STDOUT, CELL)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:30.573732] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully created container for instance 2594f12e-5ef3-4fd7-83fe-648b37403883 (STDOUT, CELL)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:36.555519] Invoking pre-start scripts. (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:36.751431] Invoking start command. (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:37.162199] > start (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:37.910#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-13879#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:37.162248] > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:37.294887] VCAP_SERVICES: (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:37.295047] { (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:37.295064] "hana": [ (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:37.295067] { (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:37.295071] "name": "riskmanagement-db", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:37.295079] "label": "hana", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:37.295085] "plan": "hdi-shared", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:37.295087] "credentials": { (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:37.295090] "schema": "D82EE8E43ACE436781DF981E81185A39", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:37.295094] "database_id": "90b6793e-53d8-43b4-8214-38ffead076bd", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:37.295100] "user": "D82EE8E43ACE436781DF981E81185A39_EBOZUV1VJW1X6ZNUIOU1NJVOO_RT", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:37.295107] "hdi_user": "D82EE8E43ACE436781DF981E81185A39_EBOZUV1VJW1X6ZNUIOU1NJVOO_DT" (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:37.295109] }, (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:37.295113] "tags": [ (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:37.295115] "hana", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:37.295118] "database", (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:37.295120] "relational" (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:37.295122] ] (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:37.295124] } (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:37.295126] ] (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:37.295128] } (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:41.518194] @sap/hdi-deploy, version 5.6.1 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.15.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:41.518394] Deployment started at 2026-06-13 12:07:41 (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:41.518606] Using hdb@2.27.1 for connection (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:41.518616] Detection of server version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:41.518645] Detection of cloud version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:41.518652] Detection of container API version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:41.518655] Detection of HDI version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:41.519043] Deployment ended at 2026-06-13 12:07:41 (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:41.519270] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:41.519564] (4s 315ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:41.532158] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:41.532179] npm notice New minor version of npm available! 11.12.1 -> 11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:41.532183] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:41.532186] npm notice To update run: npm install -g npm@11.17.0 (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:41.532188] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:41.606688] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:42.182324] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance 2594f12e-5ef3-4fd7-83fe-648b37403883 (STDOUT, CELL)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:42.182365] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance 2594f12e-5ef3-4fd7-83fe-648b37403883 (STDOUT, CELL)#
+#2026 06 13 12:07:47.964#Z#DEBUG#16de5545-6720-11f1-bc0c-eeee0a9c2b38.riskmanagement-db-deployer#flowable-async-job-executor-thread-33613#
+[PollExecuteTaskStatusExecution] a03e04ba-b5b2-4ce4-85c7-2db076d5e204 [2026-06-13T12:07:44.936393] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance 2594f12e-5ef3-4fd7-83fe-648b37403883 (STDOUT, CELL)#
