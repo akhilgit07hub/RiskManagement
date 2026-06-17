@@ -31,12 +31,11 @@
   "cds": {
     "requires": {
       "[production]": {
-        "db": "hana",
-        "auth": "xsuaa"
+        "db": "hana"
       },
       "auth": {
         "[development]": {
-          "kind": "dummy"
+          "kind": "mocked"
         },
         "[production]": {
           "kind": "xsuaa"

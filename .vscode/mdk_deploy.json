@@ -1,0 +1,10 @@
+{
+	"Application": "/home/user/projects/RiskManagement-1/RisksMobile/Application.app",
+	"Target": "Mobile & Cloud",
+	"OtherApps": [
+		{
+			"Application": "/home/user/projects/RiskManagement-1/RisksMobile/Application.app",
+			"Target": "Mobile & Cloud"
+		}
+	]
+}
